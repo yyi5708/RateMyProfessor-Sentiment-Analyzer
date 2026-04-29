@@ -1,3 +1,6 @@
+Website: https://main.d1w3q29c9ij8bq.amplifyapp.com/
+Video: https://www.youtube.com/watch?v=UvLLNfPSTDk
+
 # RateMyProfessor Sentiment Analyzer
 
 **Team:** Alex Hetrick, Muhammad Yousaf Iqbal, Caleb Alemu, Devin Rhodie
